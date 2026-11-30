@@ -1,15 +1,17 @@
 ## Find an entry
 
-Select **System**, **Secure**, or **Global**. Search matches keys, values, and table names in the current view. Use **Favorites** to show starred entries or the **Modified** filter to show tracked changes in the selected table. The **Modified** tab brings tracked changes from all three tables together, including deletions.
+Select **System**, **Secure**, or **Global**. Search matches keys, values, and table names in the current view. Use **Favorites** to show starred entries. Its count reflects the entries in the current tab. Use the **Modified** filter to show tracked changes in the selected table. The **Modified** tab brings tracked changes from all three tables together, including deletions.
 
 ## Add, edit, or delete
 
 | Action | Where to find it |
 | --- | --- |
 | Edit an existing entry | Tap the entry, update **Value**, and select **Save Changes**. |
-| Add an entry | Tap **+**, choose the **Target Table**, enter the **Key** and **Value**, and select **Add Setting**. An existing key in that table is updated. |
+| Add an entry | Open the table where the entry belongs, then tap **+**. Enter the **Key** and **Value**, and select **Add Setting**. An existing key in that table is updated. |
 | Delete an entry | Open the entry, select **Delete**, and confirm. |
 | Pin an entry | Tap its star. Use **Favorites** to find it later. |
+
+In version 2.1.1, the add sheet also includes a **Target Table** selector.
 
 The editor identifies the value type and offers presets for supported keys. It validates some values before saving. Android can still reject a change, and stored values can behave differently across devices.
 
